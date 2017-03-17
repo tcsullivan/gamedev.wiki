@@ -9,3 +9,9 @@ The list of all items is currently contained in config/items.xml. In this file, 
 **width:** The width of the item, in pixels.  
 **height:** The height of the item, in pixels.  
 **sprite:** The file path of the texture associated with this item.
+
+## currency
+    <currency name="Penny" value="1" sprite="penny.png" />
+**name:** The display name of the currency. Probably will be used as an identifier; don't have duplicates.  
+**value:** The amount of value one of these is worth. In this example, the Penny is worth 1 value.  
+**sprite:** The file path of the texture associated with this currency.
