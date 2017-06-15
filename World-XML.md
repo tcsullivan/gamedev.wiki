@@ -42,5 +42,49 @@ Contains the X value that the player should be placed at inside the world on loa
 Defines the time that should be set when loading the world. The game's clock goes over a 20000 tick day cycle: 0 is midnight, 10000 is noon.
   
 ---
-### dialog tags
-Entities can be given dialog. For each entity that has dialog, a Dialog block should be defined.
+### dialog tags  
+Entities can be given dialog. For each entity that has dialog, a Dialog block should be defined:  
+
+    <Dialog name="..."></Dialog>  
+**name:** The name of the entity this dialog belongs to.  
+  
+Dialog blocks contain smaller text blocks, labeled with id numbers. These text blocks can contain multiple smaller pieces to affect things like quests, items, etc.
+
+    <text id="..." nextid="..."></text>  
+**id:** The id of this text block. Used to give dialog order.  
+**nextid:** The id of the next text block linked to this one.  
+  
+---
+### text tags
+
+    <set id="..." value="..."/>  
+Sets a brice entry to the given value.  
+**id:** The id of the brice entry (creating it if it does not exist).  
+**value:** The value to give the brice entry.  
+
+    <give name="..." count="..."/>  
+Gives items to the player.  
+**name:** The name of the item to take.  
+**count:** How much of that item to take.  
+
+    <quest assign="..." desc="...">...</quest>  
+    <quest check="..."/>  
+Assigns or checks/finishes quests for the player.  
+**assign:** The title of the quest being assigned to the player.  
+**desc:** The description of the new quest.  
+ - The body of a quest assign block should contain a comma-separated list of items, quantities, and awards:  
+
+    Test item, 4  
+    Reward,  
+    Rewarded item, 1  
+  
+If this was placed in the body of the quest assign tag, the quest would require 4 Test items, with an award of 1 Rewarded item.  
+**check:** Checks if the player has met the requirements of the quest with the given title, completing the quest if so.  
+
+    <option name="..." value="..."/>  
+Adds a clickable-option to the dialog box.  
+**name:** The text for the option.  
+**value:** ...not sure what this does.  
+
+    <content>...</content>  
+The body of this block is trimmed and displayed as dialog.  
