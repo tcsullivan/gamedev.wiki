@@ -16,12 +16,12 @@ Other types currently have no function.
 **width:** The width of the item, in pixels.  
 **height:** The height of the item, in pixels.  
 **sprite:** The file path of the texture associated with this item.  
-**sound:** Path to a sound file to play on usage of the item.
-**cooldown:** The amount of milliseconds the player must wait between item usages.
-**heal:** The amount of HP to be healed on item usage.
+**sound:** Path to a sound file to play on usage of the item.  
+**cooldown:** The amount of milliseconds the player must wait between item usages.  
+**heal:** The amount of HP to be healed on item usage.  
 
 ## currency
     <currency name="Penny" value="1" sprite="penny.png" />
 **name:** The display name of the currency. Probably will be used as an identifier; don't have duplicates.  
 **value:** The amount of value one of these is worth. In this example, the Penny is worth 1 value.  
-**sprite:** The file path of the texture associated with this currency.
+**sprite:** The file path of the texture associated with this currency.  
