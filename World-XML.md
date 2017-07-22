@@ -14,9 +14,8 @@ The following tags go inside the above ones:
   
   
   
-    <style background="0" bgm="assets/music/..." folder="assets/style/..." ></style>
+    <style bgm="assets/music/..." folder="assets/style/..." ></style>
 Defines the theme/music for the world.  
-**background:** Not sure to be honest, may not really be necessary anymore.  
 **bgm:** The path to the BGM for the world.  
 **folder:** The folder containing sprites for the world's environment.  
 Background layers must then be defined inside the style. These are in the form of `<layer path=""/>`, where path is the filename of the image for the background layer (the style block's folder attribute is prefixed to this).  
