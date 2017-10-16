@@ -43,6 +43,7 @@ Contains the X value that the player should be placed at inside the world on loa
 Defines the time that should be set when loading the world. The game's clock goes over a 20000 tick day cycle: 0 is midnight, 10000 is noon.
   
 Entity tags (see the Entities page) are to be used within the ```World``` tag to define entities.
+  
 ---
 ### dialog tags  
 Entities can be given dialog. For each entity that has dialog, a Dialog block should be defined:  
