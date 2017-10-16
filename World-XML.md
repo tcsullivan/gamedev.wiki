@@ -1,6 +1,7 @@
 # world xml
 In-game 'worlds' are defined in XML files in the XML folder that you give the path for in config/settings.xml. These files contain the world definition, as well as things like dialogs for NPCs and entity declarations.
   
+XML files can take include statements, in the form ```<include file="path/to/file.xml"/>```. This is critically helpful when defining entities (see the Entities page), so that code does not need to be copied for every XML file. At the moment only one XML file can be included per file.  
 ---
 ### world tags
     <World></World>
@@ -41,6 +42,7 @@ Contains the X value that the player should be placed at inside the world on loa
     <time>...</time>
 Defines the time that should be set when loading the world. The game's clock goes over a 20000 tick day cycle: 0 is midnight, 10000 is noon.
   
+Entity tags (see the Entities page) are to be used within the ```World``` tag to define entities.
 ---
 ### dialog tags  
 Entities can be given dialog. For each entity that has dialog, a Dialog block should be defined:  
