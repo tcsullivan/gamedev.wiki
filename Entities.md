@@ -33,7 +33,7 @@ An entity must have a position to exist.
 ```
 <Position value="0.0,100.0" />
 ```
-The default position value will determine where the entity spawns.
+The default position value will determine where the entity spawns. If no coordinate is specified, the entity will spawn at any x coordinate within the world with a y of 150.
   
 ### direction
 I.e. velocity. Ideal to have if the entity needs to move.
