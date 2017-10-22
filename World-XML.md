@@ -2,6 +2,7 @@
 In-game 'worlds' are defined in XML files in the XML folder that you give the path for in config/settings.xml. These files contain the world definition, as well as things like dialogs for NPCs and entity declarations.
   
 XML files can take include statements, in the form ```<include file="path/to/file.xml"/>```. This is critically helpful when defining entities (see the Entities page), so that code does not need to be copied for every XML file. At the moment only one XML file can be included per file.  
+  
 ---
 ### world tags
     <World></World>
@@ -21,9 +22,8 @@ Defines the theme/music for the world.
 **folder:** The folder containing sprites for the world's environment.  
 Background layers must then be defined inside the style. These are in the form of `<layer path=""/>`, where path is the filename of the image for the background layer (the style block's folder attribute is prefixed to this).  
 
-    <generation width="..." />
-Generates the world's terrain. Necessary for the world to function.  
-**width:** The width of the world, in HLINEs.  
+    <generation> [Lua Code] </generation>
+Generates the world's terrain. Necessary for the world to function. To generate the terrain two Lua functions must be written, see the Lua page for what exactly is needed.  
 
     <weather>...</weather>
 Defines the current weather in the world. Options available are:
